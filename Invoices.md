@@ -25,3 +25,16 @@ Given the serial number, this function will get the contents of a single invoice
 ```php
 $invoice = $travelperk->expenses()->invoices()->pdf('your-invoice-serial-number');
 ```
+## List all invoice lines
+[List all invoice lines reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-invoice-lines-1).
+
+This function will return a list of all invoice lines.
+```php
+# Retrieve all invoice lines without pagination
+$invoices = $travelperk->expenses()->invoices()->lines();
+
+#Retrieve an invoice lines paginated response
+$invoices = $travelperk->expenses()->invoices()->lines(
+  (new InvoiceLinesInputParams())->setOffset(50)->setLimit(10)
+);
+```
