@@ -10,6 +10,6 @@ $invoices = $travelperk->expenses()->invoices()->all();
 
 #Retrieve an invoices paginated response
 $invoices = $travelperk->expenses()->invoices()->all(
-  (new InvoicesInputParams())->setOffset(5)->setLimit(10)
+  (new InvoicesInputParams())->setOffset(50)->setLimit(10)
 );
 ```
