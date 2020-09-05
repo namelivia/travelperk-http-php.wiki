@@ -18,3 +18,10 @@ Given the serial number, this function will get the contents of a single invoice
 ```php
 $invoice = $travelperk->expenses()->invoices()->get('your-invoice-serial-number');
 ```
+## Retrieve invoice PDF
+[Retrieve invoice PDF reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#download-pdf).
+
+Given the serial number, this function will get the contents of a single invoice as a PDF file.
+```php
+$invoice = $travelperk->expenses()->invoices()->pdf('your-invoice-serial-number');
+```
