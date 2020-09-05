@@ -1,5 +1,5 @@
 ## List All Invoices
-[List All Invoices reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-invoice-profiles).
+[List All Invoices reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-invoice).
 
 This function will return a list of all invoices.
 
