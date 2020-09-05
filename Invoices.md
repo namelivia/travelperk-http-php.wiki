@@ -11,3 +11,10 @@ $invoices = $travelperk->expenses()->invoices()->all(
   (new InvoicesInputParams())->setOffset(50)->setLimit(10)
 );
 ```
+## Retrieve an invoice
+[Retrieve an invoice reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#get-invoice).
+
+Given the serial number, this function will get the contents of a single invoice.
+```php
+$invoice = $travelperk->expenses()->invoices()->get('your-invoice-serial-number');
+```
