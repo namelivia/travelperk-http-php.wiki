@@ -2,7 +2,8 @@
 <ul>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Expenses">Expenses</a>
     <ul>
-      <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Activity-Goals">Activity Goals</a></li>
+      <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Invoices">Invoices</a></li>
+      <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Invoice-Profiles">Invoice Profiles</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/SCIM">SCIM</a>
