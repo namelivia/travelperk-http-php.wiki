@@ -1,4 +1,4 @@
-## List all webhook endpoints
+## List all webhooks
 [List all webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-webhooks).
 
 This function will list all webhook subscriptions.
