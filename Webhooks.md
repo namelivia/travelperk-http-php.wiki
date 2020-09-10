@@ -22,9 +22,9 @@ $webhook = $travelperk->webhooks()->webhooks()->create(
 ```
 
 ## Retrieve a webhook
-[Retrieve a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#update-subscription).
+[Retrieve a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#get-subscription-details).
 
-Given a webhook id this function will get the details for an specific webhook endpoint.
+Given a webhook id this function will get the details for an specific webhook.
 ```php
 $webhook = $travelperk->webhooks()->webhooks()->get('webhook-id');
 ```
