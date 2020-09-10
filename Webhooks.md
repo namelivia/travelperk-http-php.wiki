@@ -56,5 +56,5 @@ $webhook = $travelperk->webhooks()->webhooks()->test('webhook-id');
 
 Given a webhook id this function will remove the webhook.
 ```php
-$webhook = $travelperk->webhooks()->webhooks()->test('webhook-id');
+$webhook = $travelperk->webhooks()->webhooks()->delete('webhook-id');
 ```
