@@ -13,3 +13,11 @@ This function will return all available resources types for TravelPerk's SCIM AP
 ```php
 $types = $travelperk->scim()->discovery()->resourceTypes();
 ```
+
+## List all schemas
+[List all schemas reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-all-schemas).
+
+This function will return all schemas and their attributes.
+```php
+$schemas = $travelperk->scim()->discovery()->schemas();
+```
