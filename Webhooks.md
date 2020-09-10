@@ -21,10 +21,21 @@ $webhook = $travelperk->webhooks()->webhooks()->create(
 );
 ```
 
-## Retrieve a webhook
-[Retrieve a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#get-subscription-details).
+## Update a webhook
+[Update a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#update-subscription).
 
 Given a webhook id this function will get the details for an specific webhook endpoint.
 ```php
 $webhook = $travelperk->webhooks()->webhooks()->get('webhook-id');
+```
+
+Given an id and the attributes to update for a webhook, this function will create a webhook that will subscribe to one or more events.
+```php
+$webhook = $travelperk->webhooks()->webhooks()->update(
+  'webhook-id',
+  new UpdateWebhookInputParams()
+    ->setName('newName') # Update the name
+    ->setEnabled(false) # And disable the webhook
+  )
+);
 ```
