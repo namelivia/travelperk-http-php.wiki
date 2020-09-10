@@ -10,7 +10,7 @@ $webhooks = $travelperk->webhooks()->webhooks()->all();
 [Create a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#subscribe-to-event).
 
 Given the attributes for a new webhook, this function will create a webhook that will subscribe to one or more events.
-```phpwe
+```php
 $webhook = $travelperk->webhooks()->webhooks()->create(
   new CreateWebhookInputParams(
     'webhookName',
