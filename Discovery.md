@@ -21,3 +21,11 @@ This function will return all schemas and their attributes.
 ```php
 $schemas = $travelperk->scim()->discovery()->schemas();
 ```
+
+## User schema details
+[User schema details reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#retrieve-a-user).
+
+This function will list all attributes for the User schema.
+```php
+$schemas = $travelperk->scim()->discovery()->userSchema();
+```
