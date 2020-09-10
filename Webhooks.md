@@ -11,10 +11,12 @@ $webhooks = $travelperk->webhooks()->webhooks()->all();
 
 This function will create a webhook that will subscribe to one or more events.
 ```php
-$webhook = $travelperk->webhooks()->webhooks()->create(new CreateWebhookInputParams(
-  'webhookName',
-  'webhookUrl',
-  'webhookSecret',
-  'webhookEvents'
-));
+$webhook = $travelperk->webhooks()->webhooks()->create(
+  new CreateWebhookInputParams(
+    'webhookName',
+    'webhookUrl',
+    'webhookSecret',
+    'webhookEvents'
+  )
+);
 ```
