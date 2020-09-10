@@ -27,5 +27,13 @@ $schemas = $travelperk->scim()->discovery()->schemas();
 
 This function will list all attributes for the User schema.
 ```php
-$schemas = $travelperk->scim()->discovery()->userSchema();
+$schema = $travelperk->scim()->discovery()->userSchema();
+```
+
+## Enterprise user schema details
+[Enterprise user schema details reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#retrieve-an-enterprise-user).
+
+This function will list all attributes for the User schema.
+```php
+$schema = $travelperk->scim()->discovery()->enterpriseUserSchema();
 ```
