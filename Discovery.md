@@ -1,7 +1,15 @@
 ## Service provider configuration
 [Service provider configuration reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#service-provider-configuration).
 
-This function will return TravelPerk's configuration details for our SCIM API, including which operations are supported..
+This function will return TravelPerk's configuration details for our SCIM API, including which operations are supported.
 ```php
 $config = $travelperk->scim()->discovery()->serviceProviderConfig();
+```
+
+## List resource types
+[List resource types reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-resource-types).
+
+This function will return all available resources types for TravelPerk's SCIM API.
+```php
+$types = $travelperk->scim()->discovery()->resourceTypes();
 ```
