@@ -42,3 +42,19 @@ $webhook = $travelperk->webhooks()->webhooks()->update(
   )
 );
 ```
+
+## Test a webhook
+[Test a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#delete-webhook-subscription).
+
+Given a webhook id this function will perform a test call to the endpoint url.
+```php
+$webhook = $travelperk->webhooks()->webhooks()->test('webhook-id');
+```
+
+## Delete a webhook
+[Delete a webhook endpoints reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#delete-webhook-subscription).
+
+Given a webhook id this function will remove the webhook.
+```php
+$webhook = $travelperk->webhooks()->webhooks()->test('webhook-id');
+```
