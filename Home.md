@@ -3,4 +3,4 @@
 Check the sections on the menu on the right or select one of the sections from this list:
 - [Expenses](https://github.com/namelivia/travelperk-http-php/wiki/Expenses)
 - [SCIM](https://github.com/namelivia/travelperk-http-php/wiki/SCIM)
-- [Webhooks](https://github.com/namelivia/travekperk-http-php/wiki/Webhooks)
+- [Webhooks](https://github.com/namelivia/travelperk-http-php/wiki/Webhooks)
