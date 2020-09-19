@@ -43,3 +43,21 @@ $user = $travelperk->scim()->users()->get('user-id');
 [Update a user endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#update-a-user).
 
 This operation [has not been implemented yet](https://github.com/namelivia/travelperk-http-php/issues/7) you can use Replace a user instead.
+
+## Replace a user
+[Replace a user endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#replace-a-user).
+
+Given a user id and a set of attributes this will override all of a user's attributes.
+```php
+$replacedUser = $travelperk->scim()->users()->replace(
+  'user-to-be-replaced-id',
+  new ReplaceUserInputParams(
+    'username',
+    true, # Active user
+    new NameInputParams(
+      'Given name',
+      'Family name'
+    )
+  )
+);
+```
