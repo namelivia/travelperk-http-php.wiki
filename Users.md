@@ -38,3 +38,8 @@ Given a user id this function will return all user fields.
 ```php
 $user = $travelperk->scim()->users()->get('user-id');
 ```
+
+## Update a user
+[Update a user endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#update-a-user).
+
+This operation [has not been implemented](https://github.com/namelivia/travelperk-http-php/issues/7) use Replace a user instead.
