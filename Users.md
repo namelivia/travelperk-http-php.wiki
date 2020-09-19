@@ -30,3 +30,11 @@ $newUser = $travelperk->scim()->users()->create(
   )
 );
 ```
+
+## Retrieve a user
+[Retrieve a user endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#retrieve-a-user-1).
+
+Given a user id this function will return all user fields.
+```php
+$user = $travelperk->scim()->users()->get('user-id');
+```
