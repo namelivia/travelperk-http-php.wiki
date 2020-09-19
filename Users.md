@@ -36,7 +36,8 @@ $newUser = $travelperk->scim()->users()->create(
 
 Given a user id this function will return all user fields.
 ```php
-$user = $travelperk->scim()->users()->get('user-id');
+$userId = 1;
+$user = $travelperk->scim()->users()->get($userId);
 ```
 
 ## Update a user
@@ -49,8 +50,9 @@ This operation [has not been implemented yet](https://github.com/namelivia/trave
 
 Given a user id and a set of attributes this will override all of a user's attributes.
 ```php
+$userId = 1;
 $replacedUser = $travelperk->scim()->users()->replace(
-  'user-to-be-replaced-id',
+  $userId,
   new ReplaceUserInputParams(
     'username',
     true, # Active user
@@ -60,4 +62,13 @@ $replacedUser = $travelperk->scim()->users()->replace(
     )
   )
 );
+```
+
+## Delete a user
+[Delete a user endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#deactivate-a-user).
+
+Given a user id this function will remove it.
+```php
+$userId = 1;
+$travelperk->scim()->users()->delete($userId);
 ```
