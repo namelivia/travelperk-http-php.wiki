@@ -1,5 +1,5 @@
 ![TravelPerk PHP SDK](https://user-images.githubusercontent.com/1571416/89100428-2c30cd00-d3f7-11ea-9c4a-37b17f9e9ae4.png)
-# Welcome to the travelperk-http-php!
+# Welcome to the travelperk-http-php documentation!
 Check the sections on the menu on the right or select one of the sections from this list:
 - [Expenses](https://github.com/namelivia/travelperk-http-php/wiki/Expenses)
 - [SCIM](https://github.com/namelivia/travelperk-http-php/wiki/SCIM)
