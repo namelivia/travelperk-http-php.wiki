@@ -4,13 +4,12 @@
 This function will return a list of all invoices.
 ```php
 # Retrieve all invoices without pagination
-$invoices = $travelperk->expenses()->invoices()->all();
+$invoices = $travelperk->expenses()->invoices()->query()->get();
 
 #Retrieve an invoices paginated response
-$invoices = $travelperk->expenses()->invoices()->all(
-  (new InvoicesInputParams())->setOffset(50)->setLimit(10)
-);
+$invoices = $travelperk->expenses()->invoices()->query()->setOffset(50)->setLimit(10)->get();
 ```
+
 ## Retrieve an invoice
 [Retrieve an invoice reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#get-invoice).
 
