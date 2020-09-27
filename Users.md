@@ -4,7 +4,7 @@
 This function will list all users.
 ```php
 #Get all users without pagination
-$users = $travelperk->scim()->users()->all();
+$users = $travelperk->scim()->users()->query()->get();
 
 #Get paginated users
 $users = $travelperk->scim()->users()->query()
