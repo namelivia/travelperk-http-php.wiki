@@ -30,10 +30,11 @@ $invoice = $travelperk->expenses()->invoices()->pdf('your-invoice-serial-number'
 This function will return a list of all invoice lines.
 ```php
 # Retrieve all invoice lines without pagination
-$invoices = $travelperk->expenses()->invoices()->lines();
+$invoices = $travelperk->expenses()->invoices()->linesQuery()->get();
 
 #Retrieve an invoice lines paginated response
-$invoices = $travelperk->expenses()->invoices()->lines(
-  (new InvoiceLinesInputParams())->setOffset(50)->setLimit(10)
-);
+$invoices = $travelperk->expenses()->invoices()->linesQuery()
+  ->setOffset(50)
+  ->setLimit(10)
+  ->get();
 ```
