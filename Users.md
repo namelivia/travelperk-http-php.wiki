@@ -7,10 +7,10 @@ This function will list all users.
 $users = $travelperk->scim()->users()->all();
 
 #Get paginated users
-$users = $travelperk->scim()->users()->all((new UsersInputParams())
+$users = $travelperk->scim()->users()->query()
   ->setCount(3)
   ->setStartIndex(3)
-);
+  ->get();
 ```
 
 ## Create a new user
