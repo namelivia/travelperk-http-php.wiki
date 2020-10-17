@@ -32,13 +32,10 @@ $webhook = $travelperk->webhooks()->webhooks()->get('webhook-id');
 
 Given an id and the attributes to update for a webhook, this function will update the webhook and set the attributes passed.
 ```php
-$webhook = $travelperk->webhooks()->webhooks()->update(
-  'webhook-id',
-  new UpdateWebhookInputParams()
-    ->setName('newName') # Update the name
-    ->setEnabled(false) # And disable the webhook
-  )
-);
+$webhook = $travelperk->webhooks()->webhooks()->update('webhook-id')
+  ->setName('newName') # Update the name
+  ->setEnabled(false) # And disable the webhook
+  ->save();
 ```
 
 ## Test a webhook
