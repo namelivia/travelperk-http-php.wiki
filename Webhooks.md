@@ -15,7 +15,7 @@ $webhook = $travelperk->webhooks()->webhooks()->create(
   'webhookName',
   'webhookUrl',
   'webhookSecret',
-  ['webhookEvent1, 'wehookEvent2']
+  ['webhookEvent1', 'wehookEvent2']
 );
 ```
 
