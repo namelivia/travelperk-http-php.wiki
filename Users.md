@@ -16,19 +16,28 @@ $users = $travelperk->scim()->users()->query()
 ## Create a new user
 [Create a new user reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#create-a-new-user).
 
-Given some mandatory parameters, this function will create and return new user.
+A user can be created using the create method, setting the minimum required parameters like this:
 
 ```php
 $newUser = $travelperk->scim()->users()->create(
-  new CreateUserInputParams(
-    'username',
-    true, # Create an active user
-    new NameInputParams(
-      'Given name',
-      'Family name'
-    )
-  )
+  'username',
+  true, # Create an active user
+  'Given name',
+  'Family name'
 );
+```
+
+Or for more complex user creation the `make` method can be used for creating a new user request, setting all available attributes an finally calling the `save` method for sending the new user to TravelPerk like:
+
+```php
+$newUser = $travelperk->scim()->users()->make(
+  'username',
+  true, # Create an active user
+  'Given name',
+  'Family name'
+)->setLocale('en')
+ ->setTitle('manager')
+ ->save();
 ```
 
 ## Retrieve a user
