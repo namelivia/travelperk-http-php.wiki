@@ -60,17 +60,13 @@ This operation [has not been implemented yet](https://github.com/namelivia/trave
 Given a user id and a set of attributes this will override all of a user's attributes.
 ```php
 $userId = 1;
-$replacedUser = $travelperk->scim()->users()->replace(
+$replacedUser = $travelperk->scim()->users()->modify(
   $userId,
-  new ReplaceUserInputParams(
-    'username',
-    true, # Active user
-    new NameInputParams(
-      'Given name',
-      'Family name'
-    )
-  )
-);
+  'username',
+  true, # Active user
+  'Given name',
+  'Family name'
+)->setLocale('fr')->save();
 ```
 
 ## Delete a user
