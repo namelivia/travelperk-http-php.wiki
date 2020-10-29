@@ -27,3 +27,11 @@ Given the iata code for the airline this function will fetch the safety measures
 ```php
 $webhook = $travelperk->travelSafe()->travelSafe()->airlineSafetyMeasures('LH');
 ```
+
+
+## Get location types
+
+Will return all possible location types.
+```php
+$travelperk->travelSafe()->travelSafe()->locationTypes();
+```
