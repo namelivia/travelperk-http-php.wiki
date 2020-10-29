@@ -38,3 +38,25 @@ $invoices = $travelperk->expenses()->invoices()->linesQuery()
   ->setLimit(10)
   ->get();
 ```
+
+## Get billing periods
+
+Will return all possible billing periods.
+```php
+$travelperk->expenses()->invoices()->billingPeriods();
+```
+
+## Get statuses
+
+Will return all possible statuses.
+```php
+$travelperk->expenses()->invoices()->statuses();
+```
+
+
+## Get sorting values
+
+Will return all possible sorting values.
+```php
+$travelperk->expenses()->invoices()->sorting();
+```
