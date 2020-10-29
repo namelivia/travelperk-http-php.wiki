@@ -77,3 +77,17 @@ Given a user id this function will remove it.
 $userId = 1;
 $travelperk->scim()->users()->delete($userId);
 ```
+
+## Get genders
+
+Will return all possible genders.
+```php
+$travelperk->scim()->users()->genders();
+```
+
+## Get languages
+
+Will return all possible languages.
+```php
+$travelperk->scim()->users()->languages();
+```
