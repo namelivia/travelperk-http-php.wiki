@@ -13,4 +13,5 @@
     </ul>
   </li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Webhooks">Webhooks</a></li>
+  <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/TravelSafe">TravelSafe</a></li>
 </ul>
