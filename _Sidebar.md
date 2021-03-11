@@ -16,5 +16,5 @@
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/TravelSafe">TravelSafe</a></li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/CostCenters">CostCenters</a></li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Trips">Trips</a></li>
-  <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Users">Users</a></li>
+  <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Users-(non-SCIM)">Users</a></li>
 </ul>
