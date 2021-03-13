@@ -6,6 +6,6 @@ This function will return a list of all users.
 # Retrieve all users without pagination
 $users = $travelperk->users()->users()->query()->get();
 
-#Retrieve a trips paginated response
+#Retrieve a users paginated response
 $users = $travelperk->users()->users()->query()->setOffset(50)->setLimit(10)->get();
 ```
