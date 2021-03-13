@@ -3,11 +3,5 @@
 
 Given the origin, destination, and a `Carbon` date, this function will fetch the travel restrictions between the two locations at the specific date.
 ```php
-$travelperk->travelSafe()->travelSafe()->travelRestrictions(
-  'ES',
-  'FR',
-  'country_code',
-  'country_code',
-  Carbon::today()
-);
+$travelperk->costCenters()->costCenters()->all();
 ```
