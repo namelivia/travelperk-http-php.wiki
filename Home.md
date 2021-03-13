@@ -5,6 +5,6 @@ Check the sections on the menu on the right or select one of the sections from t
 - [SCIM](https://github.com/namelivia/travelperk-http-php/wiki/SCIM)
 - [Webhooks](https://github.com/namelivia/travelperk-http-php/wiki/Webhooks)
 - [TravelSafe](https://github.com/namelivia/travelperk-http-php/wiki/TravelSafe)
-- [CostCenters](https://github.com/namelivia/travelperk-http-php/wiki/Cost-Centers)
+- [Cost Centers](https://github.com/namelivia/travelperk-http-php/wiki/Cost-Centers)
 - [Trips](https://github.com/namelivia/travelperk-http-php/wiki/Trips)
 - [Users](https://github.com/namelivia/travelperk-http-php/wiki/Users-(non-SCIM))
