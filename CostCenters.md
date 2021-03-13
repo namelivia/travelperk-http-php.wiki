@@ -19,5 +19,8 @@ $travelperk->costCenters()->costCenters()->get('your-cost-center-id');
 
 This function will update the name and/or the archive status of a cost center.
 ```php
-$travelperk->costCenters()->costCenters()->modify('your-cost-center-id')->setName('New name')->setArchive(false)->save();
+$travelperk->costCenters()->costCenters()->modify('your-cost-center-id')
+  ->setName('New name')
+  ->setArchive(false)
+  ->save();
 ```
