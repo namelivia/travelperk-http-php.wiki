@@ -31,7 +31,18 @@ $travelperk->costCenters()->costCenters()->modify('your-cost-center-id')
 This function will archive/unarchive a list of cost centers defined in the input.
 ```php
 $travelperk->costCenters()->costCenters()->bulkUpdate()
-  ->setIds('one-cost-center-id', 'another-cost-center-id')
+  ->setIds(['one-cost-center-id', 'another-cost-center-id'])
   ->setArchive(false)
+  ->save();
+```
+
+
+## Set users to a cost center
+[Set users to a cost center reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#set-users-to-a-cost-center).
+
+This function will  replace the users associated with the cost center with the list in the input.
+```php
+$travelperk->costCenters()->costCenters()->setUsers('your-cost-center-id')
+  ->setIds(['one-user-id', 'another-user-id'])
   ->save();
 ```
