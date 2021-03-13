@@ -9,7 +9,15 @@ $travelperk->costCenters()->costCenters()->all();
 ## Details of a cost center
 [Details of a cost center reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#details-of-a-cost-center).
 
-This function will return will return the details of a cost center with Its assigned users.
+This function will return will return the details of a cost center with its assigned users.
 ```php
 $travelperk->costCenters()->costCenters()->get('your-cost-center-id');
+```
+
+## Update a cost center
+[Update a cost center reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#update-a-cost-center).
+
+This function will update the name and/or the archive status of a cost center.
+```php
+$travelperk->costCenters()->costCenters()->modify('your-cost-center-id')->setName('New name')->setArchive(false)->save();
 ```
