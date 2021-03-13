@@ -1,7 +1,7 @@
 ## List of cost centers
 [List of cost centers endpoint reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#getting-started-with-your-api-2).
 
-Given the origin, destination, and a `Carbon` date, this function will fetch the travel restrictions between the two locations at the specific date.
+This function will return the list of all cost centers.
 ```php
 $travelperk->costCenters()->costCenters()->all();
 ```
