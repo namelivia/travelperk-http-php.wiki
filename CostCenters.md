@@ -24,3 +24,14 @@ $travelperk->costCenters()->costCenters()->modify('your-cost-center-id')
   ->setArchive(false)
   ->save();
 ```
+
+## Bulk update of cost centers
+[Bulk update of cost centers reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#bulk-update-of-cost-centers).
+
+This functionwill archive/unarchive a list of cost centers defined in the input.
+```php
+$travelperk->costCenters()->costCenters()->bulkUpdate()
+  ->setIds('one-cost-center-id', 'another-cost-center-id')
+  ->setArchive(false)
+  ->save();
+```
