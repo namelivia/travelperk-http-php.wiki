@@ -11,6 +11,5 @@ $travelperk->costCenters()->costCenters()->all();
 
 This function will return will return the details of a cost center with Its assigned users.
 ```php
-$costCenterId = "1";
-$travelperk->costCenters()->costCenters()->get($costCenterId);
+$travelperk->costCenters()->costCenters()->get('your-cost-center-id');
 ```
