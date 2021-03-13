@@ -10,7 +10,7 @@ $users = $travelperk->trips()->trips()->query()->get();
 $users = $travelperk->trips()->trips()->query()->setOffset(50)->setLimit(10)->get();
 ```
 ## List All Bookings
-[List All Trips reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-all-bookings).
+[List All Bookings reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#list-all-bookings).
 
 This function will return a list of all bookings.
 ```php
