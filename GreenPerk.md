@@ -4,10 +4,10 @@
 This function will return the carbon emissions for a flight.
 ```php
 $travelperk->greenPerk()->greenPerk()->flightEmissions(
-  'ES',
-  'FR',
+  'BCN',
+  'LHR',
   'economy',
-  'LHR'
+  'BA'
 )
 ```
 
