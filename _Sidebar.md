@@ -17,4 +17,5 @@
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Cost-Centers">Cost Centers</a></li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Trips">Trips</a></li>
   <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/Users-(non-SCIM)">Users</a></li>
+  <li><a href="https://github.com/namelivia/travelperk-http-php/wiki/GreenPerk">GreenPerk</a></li>
 </ul>
